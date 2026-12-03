@@ -1,0 +1,25 @@
+# Dependencies & build output
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Raw downloaded media & large MP4 videos (>100 MB GitHub limit)
+raw-assets/
+public/media/video/*.mp4
+
+# Unrelated local production & Premiere Pro folders/files
+100MEDIA/
+100MSDCF/
+Camera01/
+Entregables/
+Fotos 360/
+Fotos exported/
+insta exported/
+tomas terceros/
+videos finales/
+Adobe Premiere Pro*/
+Animation Composer/
+*.prproj
+*.prin
+*.mp3

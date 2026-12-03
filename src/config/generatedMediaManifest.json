@@ -1,0 +1,384 @@
+{
+  "generatedAt": "2026-12-03T15:23:59.834Z",
+  "ffmpegUsed": false,
+  "interior": [
+    {
+      "id": "interior-01",
+      "sourceFile": "raw-assets/Interior/1.jfif",
+      "src800": "/media/gallery/interior/interior-01-800.webp",
+      "src1600": "/media/gallery/interior/interior-01-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2576930,
+      "afterBytes": 111828
+    },
+    {
+      "id": "interior-02",
+      "sourceFile": "raw-assets/Interior/2.jfif",
+      "src800": "/media/gallery/interior/interior-02-800.webp",
+      "src1600": "/media/gallery/interior/interior-02-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2477834,
+      "afterBytes": 111416
+    },
+    {
+      "id": "interior-03",
+      "sourceFile": "raw-assets/Interior/3.jfif",
+      "src800": "/media/gallery/interior/interior-03-800.webp",
+      "src1600": "/media/gallery/interior/interior-03-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2442379,
+      "afterBytes": 109516
+    },
+    {
+      "id": "interior-04",
+      "sourceFile": "raw-assets/Interior/4.jfif",
+      "src800": "/media/gallery/interior/interior-04-800.webp",
+      "src1600": "/media/gallery/interior/interior-04-1600.webp",
+      "width": 1600,
+      "height": 893,
+      "beforeBytes": 2538805,
+      "afterBytes": 118642
+    },
+    {
+      "id": "interior-05",
+      "sourceFile": "raw-assets/Interior/5.jfif",
+      "src800": "/media/gallery/interior/interior-05-800.webp",
+      "src1600": "/media/gallery/interior/interior-05-1600.webp",
+      "width": 1600,
+      "height": 893,
+      "beforeBytes": 2529243,
+      "afterBytes": 100718
+    },
+    {
+      "id": "interior-06",
+      "sourceFile": "raw-assets/Interior/6.jfif",
+      "src800": "/media/gallery/interior/interior-06-800.webp",
+      "src1600": "/media/gallery/interior/interior-06-1600.webp",
+      "width": 1600,
+      "height": 893,
+      "beforeBytes": 2742876,
+      "afterBytes": 149102
+    },
+    {
+      "id": "interior-07",
+      "sourceFile": "raw-assets/Interior/7.jfif",
+      "src800": "/media/gallery/interior/interior-07-800.webp",
+      "src1600": "/media/gallery/interior/interior-07-1600.webp",
+      "width": 1600,
+      "height": 893,
+      "beforeBytes": 2822947,
+      "afterBytes": 193036
+    },
+    {
+      "id": "interior-08",
+      "sourceFile": "raw-assets/Interior/8.jfif",
+      "src800": "/media/gallery/interior/interior-08-800.webp",
+      "src1600": "/media/gallery/interior/interior-08-1600.webp",
+      "width": 1600,
+      "height": 893,
+      "beforeBytes": 3141470,
+      "afterBytes": 225584
+    },
+    {
+      "id": "interior-09",
+      "sourceFile": "raw-assets/Interior/9.jfif",
+      "src800": "/media/gallery/interior/interior-09-800.webp",
+      "src1600": "/media/gallery/interior/interior-09-1600.webp",
+      "width": 1600,
+      "height": 893,
+      "beforeBytes": 2584063,
+      "afterBytes": 93886
+    },
+    {
+      "id": "interior-10",
+      "sourceFile": "raw-assets/Interior/10.jfif",
+      "src800": "/media/gallery/interior/interior-10-800.webp",
+      "src1600": "/media/gallery/interior/interior-10-1600.webp",
+      "width": 1600,
+      "height": 1195,
+      "beforeBytes": 2292497,
+      "afterBytes": 76674
+    },
+    {
+      "id": "interior-11",
+      "sourceFile": "raw-assets/Interior/11.jfif",
+      "src800": "/media/gallery/interior/interior-11-800.webp",
+      "src1600": "/media/gallery/interior/interior-11-1600.webp",
+      "width": 1600,
+      "height": 893,
+      "beforeBytes": 2218289,
+      "afterBytes": 79326
+    },
+    {
+      "id": "interior-12",
+      "sourceFile": "raw-assets/Interior/12.jfif",
+      "src800": "/media/gallery/interior/interior-12-800.webp",
+      "src1600": "/media/gallery/interior/interior-12-1600.webp",
+      "width": 1600,
+      "height": 893,
+      "beforeBytes": 2953660,
+      "afterBytes": 137564
+    },
+    {
+      "id": "interior-13",
+      "sourceFile": "raw-assets/Interior/13.jfif",
+      "src800": "/media/gallery/interior/interior-13-800.webp",
+      "src1600": "/media/gallery/interior/interior-13-1600.webp",
+      "width": 1600,
+      "height": 893,
+      "beforeBytes": 2248279,
+      "afterBytes": 64108
+    },
+    {
+      "id": "interior-14",
+      "sourceFile": "raw-assets/Interior/14.jfif",
+      "src800": "/media/gallery/interior/interior-14-800.webp",
+      "src1600": "/media/gallery/interior/interior-14-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2142370,
+      "afterBytes": 63796
+    },
+    {
+      "id": "interior-15",
+      "sourceFile": "raw-assets/Interior/15.jfif",
+      "src800": "/media/gallery/interior/interior-15-800.webp",
+      "src1600": "/media/gallery/interior/interior-15-1600.webp",
+      "width": 1600,
+      "height": 893,
+      "beforeBytes": 2317378,
+      "afterBytes": 67430
+    },
+    {
+      "id": "interior-16",
+      "sourceFile": "raw-assets/Interior/16.jfif",
+      "src800": "/media/gallery/interior/interior-16-800.webp",
+      "src1600": "/media/gallery/interior/interior-16-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2375868,
+      "afterBytes": 86554
+    },
+    {
+      "id": "interior-17",
+      "sourceFile": "raw-assets/Interior/17.jfif",
+      "src800": "/media/gallery/interior/interior-17-800.webp",
+      "src1600": "/media/gallery/interior/interior-17-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2430204,
+      "afterBytes": 80344
+    },
+    {
+      "id": "interior-18",
+      "sourceFile": "raw-assets/Interior/18.jfif",
+      "src800": "/media/gallery/interior/interior-18-800.webp",
+      "src1600": "/media/gallery/interior/interior-18-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2422371,
+      "afterBytes": 111692
+    }
+  ],
+  "amenities": [
+    {
+      "id": "amenity-01",
+      "sourceFile": "raw-assets/Amenidades/a1.jfif",
+      "src800": "/media/gallery/amenities/amenity-01-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-01-1600.webp",
+      "width": 1600,
+      "height": 893,
+      "beforeBytes": 2544679,
+      "afterBytes": 115318
+    },
+    {
+      "id": "amenity-02",
+      "sourceFile": "raw-assets/Amenidades/a2.jfif",
+      "src800": "/media/gallery/amenities/amenity-02-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-02-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2482420,
+      "afterBytes": 99154
+    },
+    {
+      "id": "amenity-03",
+      "sourceFile": "raw-assets/Amenidades/a3.jfif",
+      "src800": "/media/gallery/amenities/amenity-03-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-03-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2457252,
+      "afterBytes": 84314
+    },
+    {
+      "id": "amenity-04",
+      "sourceFile": "raw-assets/Amenidades/a4.jfif",
+      "src800": "/media/gallery/amenities/amenity-04-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-04-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2767481,
+      "afterBytes": 137020
+    },
+    {
+      "id": "amenity-05",
+      "sourceFile": "raw-assets/Amenidades/a5.jfif",
+      "src800": "/media/gallery/amenities/amenity-05-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-05-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2277629,
+      "afterBytes": 64178
+    },
+    {
+      "id": "amenity-06",
+      "sourceFile": "raw-assets/Amenidades/a6.jfif",
+      "src800": "/media/gallery/amenities/amenity-06-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-06-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2792878,
+      "afterBytes": 144418
+    },
+    {
+      "id": "amenity-07",
+      "sourceFile": "raw-assets/Amenidades/a7.jfif",
+      "src800": "/media/gallery/amenities/amenity-07-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-07-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2756846,
+      "afterBytes": 154012
+    },
+    {
+      "id": "amenity-08",
+      "sourceFile": "raw-assets/Amenidades/a8.jfif",
+      "src800": "/media/gallery/amenities/amenity-08-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-08-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2804939,
+      "afterBytes": 126396
+    },
+    {
+      "id": "amenity-09",
+      "sourceFile": "raw-assets/Amenidades/a9.jfif",
+      "src800": "/media/gallery/amenities/amenity-09-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-09-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2352634,
+      "afterBytes": 77428
+    },
+    {
+      "id": "amenity-10",
+      "sourceFile": "raw-assets/Amenidades/a10.jfif",
+      "src800": "/media/gallery/amenities/amenity-10-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-10-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2558814,
+      "afterBytes": 141758
+    },
+    {
+      "id": "amenity-11",
+      "sourceFile": "raw-assets/Amenidades/a11.jfif",
+      "src800": "/media/gallery/amenities/amenity-11-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-11-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2327399,
+      "afterBytes": 80918
+    },
+    {
+      "id": "amenity-12",
+      "sourceFile": "raw-assets/Amenidades/a12.jfif",
+      "src800": "/media/gallery/amenities/amenity-12-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-12-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2756143,
+      "afterBytes": 156588
+    },
+    {
+      "id": "amenity-13",
+      "sourceFile": "raw-assets/Amenidades/a13.jfif",
+      "src800": "/media/gallery/amenities/amenity-13-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-13-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2983892,
+      "afterBytes": 221312
+    },
+    {
+      "id": "amenity-14",
+      "sourceFile": "raw-assets/Amenidades/a14.jfif",
+      "src800": "/media/gallery/amenities/amenity-14-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-14-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2536192,
+      "afterBytes": 101908
+    }
+  ],
+  "tour360": [
+    {
+      "id": "entrance",
+      "sourceFile": "raw-assets/Tour360/Entrance.jpg",
+      "panorama": "/media/tour-360/entrance-4096.webp",
+      "thumbnail": "/media/tour-360/entrance-thumb.webp",
+      "width": 4096,
+      "height": 2048,
+      "beforeBytes": 6416349,
+      "afterBytes": 223014
+    },
+    {
+      "id": "bedroom",
+      "sourceFile": "raw-assets/Tour360/Bedroom.jpg",
+      "panorama": "/media/tour-360/bedroom-4096.webp",
+      "thumbnail": "/media/tour-360/bedroom-thumb.webp",
+      "width": 4096,
+      "height": 2048,
+      "beforeBytes": 6344480,
+      "afterBytes": 266780
+    },
+    {
+      "id": "balcony",
+      "sourceFile": "raw-assets/Tour360/Balcony.jpg",
+      "panorama": "/media/tour-360/balcony-4096.webp",
+      "thumbnail": "/media/tour-360/balcony-thumb.webp",
+      "width": 4096,
+      "height": 2048,
+      "beforeBytes": 7229947,
+      "afterBytes": 423002
+    },
+    {
+      "id": "bathroom",
+      "sourceFile": "raw-assets/Tour360/Bathroom.jpg",
+      "panorama": "/media/tour-360/bathroom-4096.webp",
+      "thumbnail": "/media/tour-360/bathroom-thumb.webp",
+      "width": 4096,
+      "height": 2048,
+      "beforeBytes": 6159849,
+      "afterBytes": 192794
+    }
+  ],
+  "videos": {
+    "es": {
+      "src": "/media/video/video-es.mp4",
+      "poster": "/media/video/poster-es.webp",
+      "available": true,
+      "bytes": 180207852
+    },
+    "en": {
+      "src": "/media/video/video-en.mp4",
+      "poster": "/media/video/poster-en.webp",
+      "available": false,
+      "bytes": 0
+    }
+  }
+}

@@ -125,6 +125,10 @@ export interface TranslationSchema {
     videoPendingBody: string;
     videoPlaySpanishFallback: string;
     videoReadyPathLabel: string;
+    videoPlayCta: string;
+    videoModalClose: string;
+    videoNativeFullscreen: string;
+    videoDurationBadge: string;
   };
   location: {
     eyebrow: string;
@@ -405,6 +409,10 @@ export const translations: Record<Language, TranslationSchema> = {
         'La pista de video en Inglés se encuentra en proceso de renderizado y carga en la carpeta de medios. Mientras tanto, puedes reproducir el recorrido completo en Español o solicitar el enlace directo.',
       videoPlaySpanishFallback: 'Ver versión en Español mientras tanto',
       videoReadyPathLabel: 'Ruta preparada:',
+      videoPlayCta: 'Reproducir en pantalla completa con audio',
+      videoModalClose: 'Cerrar video',
+      videoNativeFullscreen: 'Pantalla completa',
+      videoDurationBadge: 'Full HD 1080p • 1:28 • Con audio',
     },
     location: {
       eyebrow: 'Ubicación Privilegiada',
@@ -720,6 +728,10 @@ export const translations: Record<Language, TranslationSchema> = {
         'The English-narrated video file is awaiting final upload to the media folder. Meanwhile, you can watch the full subtitled Spanish walkthrough or request the direct link.',
       videoPlaySpanishFallback: 'Watch Spanish walkthrough meanwhile',
       videoReadyPathLabel: 'Prepared path:',
+      videoPlayCta: 'Play fullscreen with audio',
+      videoModalClose: 'Close video',
+      videoNativeFullscreen: 'Fullscreen',
+      videoDurationBadge: 'Full HD 1080p • 1:28 • With audio',
     },
     location: {
       eyebrow: 'Prime Central Location',

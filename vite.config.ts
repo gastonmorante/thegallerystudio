@@ -27,7 +27,6 @@ export default defineConfig({
       output: {
         manualChunks: {
           vendor: ['react', 'react-dom', 'framer-motion', 'lucide-react'],
-          panorama: ['@photo-sphere-viewer/core', 'three'],
         },
       },
     },

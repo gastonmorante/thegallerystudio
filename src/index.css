@@ -43,14 +43,3 @@
 .gallery-strip::-webkit-scrollbar-thumb:hover {
   background: #111111;
 }
-
-/* Photo Sphere Viewer museum framing overrides */
-.psv-container {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
-  border-radius: 0.75rem;
-}
-
-.psv-navbar {
-  background: rgba(17, 17, 17, 0.72) !important;
-  backdrop-filter: blur(10px);
-}

@@ -10,16 +10,6 @@ export interface GalleryPhoto {
   caption: Record<Language, string>;
 }
 
-export interface Tour360Scene {
-  id: string;
-  panorama: string;
-  thumbnail: string;
-  label: Record<Language, string>;
-  subtitle: Record<Language, string>;
-  defaultYaw: string;
-  defaultPitch: string;
-}
-
 export interface VideoSourceConfig {
   language: Language;
   src: string;
@@ -163,53 +153,6 @@ const AMENITY_CAPTIONS: Array<Record<Language, string>> = [
   },
 ];
 
-const TOUR_360_META: Record<
-  string,
-  {
-    label: Record<Language, string>;
-    subtitle: Record<Language, string>;
-    defaultYaw: string;
-    defaultPitch: string;
-  }
-> = {
-  entrance: {
-    label: { es: 'Acceso y Cocineta', en: 'Entrance & Kitchenette' },
-    subtitle: {
-      es: 'Recibidor, baño completo y barra equipada',
-      en: 'Entry foyer, full bath & equipped kitchenette',
-    },
-    defaultYaw: '0deg',
-    defaultPitch: '-4deg',
-  },
-  bedroom: {
-    label: { es: 'Área Principal & Cama', en: 'Main Studio & King Bed' },
-    subtitle: {
-      es: 'Cama King Size, Smart TV y escritorio',
-      en: 'King Size bed, Smart TV & workspace desk',
-    },
-    defaultYaw: '15deg',
-    defaultPitch: '-5deg',
-  },
-  balcony: {
-    label: { es: 'Balcón Privado', en: 'Private Balcony' },
-    subtitle: {
-      es: 'Terraza exterior con celosía y brisa del Caribe',
-      en: 'Outdoor terrace with architectural lattice screen',
-    },
-    defaultYaw: '-10deg',
-    defaultPitch: '-2deg',
-  },
-  bathroom: {
-    label: { es: 'Baño Completo', en: 'Full Bathroom' },
-    subtitle: {
-      es: 'Acabados en mármol y regadera de cristal',
-      en: 'Marble-look vanity & glass walk-in shower',
-    },
-    defaultYaw: '0deg',
-    defaultPitch: '-6deg',
-  },
-};
-
 export const CLOUDPANO_TOUR_URL = 'https://app.cloudpano.com/tours/4VcIYLESR';
 
 export const INTERIOR_GALLERY: GalleryPhoto[] = manifest.interior.map((item, idx) => ({
@@ -242,21 +185,6 @@ export const DIPTYCH_AMENITIES = {
   rooftop: AMENITIES_GALLERY[12] || AMENITIES_GALLERY[0],
   miroLobby: AMENITIES_GALLERY[10] || AMENITIES_GALLERY[1],
 };
-
-export const TOUR_360_SCENES: Tour360Scene[] = manifest.tour360.map((scene) => {
-  const meta = TOUR_360_META[scene.id] || {
-    label: { es: scene.id, en: scene.id },
-    subtitle: { es: 'Vista 360° interactiva', en: 'Interactive 360° panorama' },
-    defaultYaw: '0deg',
-    defaultPitch: '0deg',
-  };
-  return {
-    id: scene.id,
-    panorama: scene.panorama,
-    thumbnail: scene.thumbnail,
-    ...meta,
-  };
-});
 
 export const PROPERTY_VIDEOS: Record<Language, VideoSourceConfig> = {
   es: {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:16:27.424Z",
+  "generatedAt": "2026-12-03T18:15:47.105Z",
   "ffmpegUsed": true,
   "interior": [
     {
@@ -325,48 +325,7 @@
       "afterBytes": 101908
     }
   ],
-  "tour360": [
-    {
-      "id": "entrance",
-      "sourceFile": "raw-assets/Tour360/Entrance.jpg",
-      "panorama": "/media/tour-360/entrance-4096.webp",
-      "thumbnail": "/media/tour-360/entrance-thumb.webp",
-      "width": 4096,
-      "height": 2048,
-      "beforeBytes": 6416349,
-      "afterBytes": 223014
-    },
-    {
-      "id": "bedroom",
-      "sourceFile": "raw-assets/Tour360/Bedroom.jpg",
-      "panorama": "/media/tour-360/bedroom-4096.webp",
-      "thumbnail": "/media/tour-360/bedroom-thumb.webp",
-      "width": 4096,
-      "height": 2048,
-      "beforeBytes": 6344480,
-      "afterBytes": 266780
-    },
-    {
-      "id": "balcony",
-      "sourceFile": "raw-assets/Tour360/Balcony.jpg",
-      "panorama": "/media/tour-360/balcony-4096.webp",
-      "thumbnail": "/media/tour-360/balcony-thumb.webp",
-      "width": 4096,
-      "height": 2048,
-      "beforeBytes": 7229947,
-      "afterBytes": 423002
-    },
-    {
-      "id": "bathroom",
-      "sourceFile": "raw-assets/Tour360/Bathroom.jpg",
-      "panorama": "/media/tour-360/bathroom-4096.webp",
-      "thumbnail": "/media/tour-360/bathroom-thumb.webp",
-      "width": 4096,
-      "height": 2048,
-      "beforeBytes": 6159849,
-      "afterBytes": 192794
-    }
-  ],
+  "tour360": [],
   "videos": {
     "es": {
       "src": "/media/video/video-es.mp4",

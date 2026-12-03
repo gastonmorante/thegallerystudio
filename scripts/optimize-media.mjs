@@ -286,10 +286,8 @@ async function main() {
     'amenity'
   );
 
-  const tour360Result = await optimizeTour360(
-    tour360Files,
-    path.join(PUBLIC_MEDIA_DIR, 'tour-360')
-  );
+  // Tour 360° uses CloudPano exclusively; skip generating local 4K panoramas
+  const tour360Result = { scenes: [], totalBefore: 0, totalAfter: 0 };
 
   const videoOutDir = path.join(PUBLIC_MEDIA_DIR, 'video');
   await ensureDir(videoOutDir);
@@ -387,13 +385,6 @@ async function main() {
       Saved: `${(((amenitiesResult.totalBefore - amenitiesResult.totalAfter) / Math.max(1, amenitiesResult.totalBefore)) * 100).toFixed(1)}%`,
     },
     {
-      Category: 'Tour 360° Equirectangular (4096w + thumb)',
-      Sources: tour360Files.length,
-      Before: formatBytes(tour360Result.totalBefore),
-      After: formatBytes(tour360Result.totalAfter),
-      Saved: `${(((tour360Result.totalBefore - tour360Result.totalAfter) / Math.max(1, tour360Result.totalBefore)) * 100).toFixed(1)}%`,
-    },
-    {
       Category: 'Video WebP Posters',
       Sources: 2,
       Before: '—',
@@ -402,7 +393,7 @@ async function main() {
     },
     {
       Category: 'TOTAL IMAGES',
-      Sources: interiorFiles.length + amenityFiles.length + tour360Files.length,
+      Sources: interiorFiles.length + amenityFiles.length,
       Before: formatBytes(imageBefore),
       After: formatBytes(imageAfter),
       Saved: `${savedPct}%`,

@@ -111,7 +111,6 @@ export interface TranslationSchema {
     tabTour: string;
     tabVideo: string;
     tourHint: string;
-    tourNativeLabel: string;
     tourCloudPanoLabel: string;
     tourOpenExternal: string;
     zoomIn: string;
@@ -396,7 +395,6 @@ export const translations: Record<Language, TranslationSchema> = {
       tabTour: 'Tour Virtual 360°',
       tabVideo: 'Video del Studio',
       tourHint: 'Arrastra para girar 360° • Usa los controles para zoom o pantalla completa',
-      tourNativeLabel: 'Visor 360° Interactivo',
       tourCloudPanoLabel: 'Tour CloudPano',
       tourOpenExternal: 'Abrir en CloudPano',
       zoomIn: 'Acercar vista',
@@ -717,7 +715,6 @@ export const translations: Record<Language, TranslationSchema> = {
       tabTour: '360° Virtual Tour',
       tabVideo: 'Studio Video',
       tourHint: 'Drag to look around 360° • Use controls to zoom or enter fullscreen',
-      tourNativeLabel: 'Interactive 360° Viewer',
       tourCloudPanoLabel: 'CloudPano Tour',
       tourOpenExternal: 'Open in CloudPano',
       zoomIn: 'Zoom in',

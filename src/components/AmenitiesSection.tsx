@@ -62,7 +62,7 @@ export const AmenitiesSection: React.FC = () => {
         {/* Curated Architectural Diptych */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-5 mb-12">
           <figure className="md:col-span-7 group overflow-hidden rounded-2xl border border-gallery-line bg-gallery-ivory shadow-plaque">
-            <div className="aspect-[16/10] overflow-hidden">
+            <div className="aspect-[16/10] h-full overflow-hidden">
               <img
                 src={DIPTYCH_AMENITIES.rooftop.src1600}
                 srcSet={`${DIPTYCH_AMENITIES.rooftop.src800} 800w, ${DIPTYCH_AMENITIES.rooftop.src1600} 1600w`}
@@ -73,14 +73,10 @@ export const AmenitiesSection: React.FC = () => {
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
               />
             </div>
-            <figcaption className="px-5 py-3.5 text-xs sm:text-sm font-medium text-miro-charcoal border-t border-gallery-line flex items-center justify-between gap-3">
-              <span>{t.amenities.diptychCaption1}</span>
-              <span className="w-2 h-2 rounded-full bg-miro-blue shrink-0" />
-            </figcaption>
           </figure>
 
           <figure className="md:col-span-5 group overflow-hidden rounded-2xl border border-gallery-line bg-gallery-ivory shadow-plaque">
-            <div className="aspect-[16/10] md:aspect-auto md:h-[calc(100%-49px)] overflow-hidden">
+            <div className="aspect-[16/10] md:aspect-auto md:h-full overflow-hidden">
               <img
                 src={DIPTYCH_AMENITIES.miroLobby.src1600}
                 srcSet={`${DIPTYCH_AMENITIES.miroLobby.src800} 800w, ${DIPTYCH_AMENITIES.miroLobby.src1600} 1600w`}
@@ -91,10 +87,6 @@ export const AmenitiesSection: React.FC = () => {
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
               />
             </div>
-            <figcaption className="px-5 py-3.5 text-xs sm:text-sm font-medium text-miro-charcoal border-t border-gallery-line flex items-center justify-between gap-3">
-              <span>{t.amenities.diptychCaption2}</span>
-              <span className="w-2 h-2 rounded-full bg-miro-red shrink-0" />
-            </figcaption>
           </figure>
         </div>
 

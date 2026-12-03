@@ -238,17 +238,9 @@ export const GallerySection: React.FC = () => {
               </div>
             </div>
 
-            {/* Caption + Miró Dot Indicators */}
-            <div className="mt-4 px-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-              <div>
-                <p className="text-sm sm:text-base font-medium text-miro-ink">
-                  {activePhoto.caption[language]}
-                </p>
-                <p className="text-[11px] text-miro-muted mt-0.5">{t.gallery.swipeHint}</p>
-              </div>
-
-              {/* Minimalist Miró Dot Indicators */}
-              <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="Slide indicators">
+            {/* Miró Dot Indicators */}
+            <div className="mt-4 px-2 flex items-center justify-center">
+              <div className="flex flex-wrap items-center justify-center gap-1.5" role="group" aria-label="Slide indicators">
                 {photos.map((p, idx) => {
                   const active = idx === index;
                   return (
@@ -391,11 +383,6 @@ export const GallerySection: React.FC = () => {
                 <ChevronRight className="w-6 h-6" />
               </button>
             </div>
-
-            {/* Lightbox Caption */}
-            <p className="text-center text-sm text-gallery-ivory/90 pb-2">
-              {activePhoto.caption[language]}
-            </p>
           </motion.div>
         )}
       </AnimatePresence>

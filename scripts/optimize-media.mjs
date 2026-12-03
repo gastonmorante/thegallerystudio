@@ -48,12 +48,21 @@ async function walkFiles(dir) {
   return results;
 }
 
-function hasFfmpeg() {
+function getFfmpegExe() {
   try {
     execFileSync('ffmpeg', ['-version'], { stdio: 'ignore' });
-    return true;
+    return 'ffmpeg';
   } catch {
-    return false;
+    try {
+      const pyOut = execFileSync(
+        'python',
+        ['-c', 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())'],
+        { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }
+      ).trim();
+      return pyOut || null;
+    } catch {
+      return null;
+    }
   }
 }
 
@@ -169,7 +178,7 @@ async function optimizeTour360(files, outDir) {
   return { scenes, totalBefore, totalAfter };
 }
 
-async function syncVideoAsset(srcPath, destPath, ffmpegAvailable) {
+async function syncVideoAsset(srcPath, destPath, ffmpegExe) {
   if (!srcPath) return { available: false, beforeBytes: 0, afterBytes: 0 };
   const srcStat = await fs.stat(srcPath);
   if (srcStat.size === 0) return { available: false, beforeBytes: 0, afterBytes: 0 };
@@ -178,7 +187,7 @@ async function syncVideoAsset(srcPath, destPath, ffmpegAvailable) {
   let alreadySynced = false;
   try {
     const destStat = await fs.stat(destPath);
-    if (destStat.size > 0 && Math.abs(destStat.size - srcStat.size) < 4096 && !ffmpegAvailable) {
+    if (destStat.size > 0 && destStat.size < 80 * 1024 * 1024) {
       alreadySynced = true;
     }
   } catch {
@@ -186,9 +195,9 @@ async function syncVideoAsset(srcPath, destPath, ffmpegAvailable) {
   }
 
   if (!alreadySynced) {
-    if (ffmpegAvailable) {
+    if (ffmpegExe) {
       execFileSync(
-        'ffmpeg',
+        ffmpegExe,
         [
           '-y',
           '-i',
@@ -198,7 +207,13 @@ async function syncVideoAsset(srcPath, destPath, ffmpegAvailable) {
           '-preset',
           'medium',
           '-crf',
-          '23',
+          '24',
+          '-maxrate',
+          '3500k',
+          '-bufsize',
+          '7000k',
+          '-pix_fmt',
+          'yuv420p',
           '-c:a',
           'aac',
           '-b:a',
@@ -304,13 +319,13 @@ async function main() {
     posterAfter += (await fs.stat(outPosterEn)).size;
   }
 
-  const ffmpegAvailable = hasFfmpeg();
+  const ffmpegExe = getFfmpegExe();
   const videoEsOut = path.join(videoOutDir, 'video-es.mp4');
   const videoEnOut = path.join(videoOutDir, 'video-en.mp4');
 
-  const esSync = await syncVideoAsset(esVideoSrc, videoEsOut, ffmpegAvailable);
+  const esSync = await syncVideoAsset(esVideoSrc, videoEsOut, ffmpegExe);
   // Also recognize manually placed video-en.mp4 inside public/media/video/
-  let enSync = await syncVideoAsset(enVideoSrc, videoEnOut, ffmpegAvailable);
+  let enSync = await syncVideoAsset(enVideoSrc, videoEnOut, ffmpegExe);
   if (!enSync.available) {
     try {
       const existingEn = await fs.stat(videoEnOut);
@@ -324,7 +339,7 @@ async function main() {
 
   const manifest = {
     generatedAt: new Date().toISOString(),
-    ffmpegUsed: ffmpegAvailable,
+    ffmpegUsed: Boolean(ffmpegExe),
     interior: interiorResult.items,
     amenities: amenitiesResult.items,
     tour360: tour360Result.scenes,

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T15:50:19.130Z",
-  "ffmpegUsed": false,
+  "generatedAt": "2026-12-03T16:16:27.424Z",
+  "ffmpegUsed": true,
   "interior": [
     {
       "id": "interior-01",
@@ -372,13 +372,13 @@
       "src": "/media/video/video-es.mp4",
       "poster": "/media/video/poster-es.webp",
       "available": true,
-      "bytes": 180207852
+      "bytes": 39934902
     },
     "en": {
       "src": "/media/video/video-en.mp4",
       "poster": "/media/video/poster-en.webp",
       "available": true,
-      "bytes": 180209208
+      "bytes": 40057903
     }
   }
 }

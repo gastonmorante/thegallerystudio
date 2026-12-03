@@ -1,7 +1,19 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Film, Globe, Maximize2, Play, PlayCircle, Volume2, X } from 'lucide-react';
+import {
+  AlertCircle,
+  ExternalLink,
+  Film,
+  Globe,
+  Loader2,
+  Maximize2,
+  Play,
+  PlayCircle,
+  RotateCcw,
+  Volume2,
+  X,
+} from 'lucide-react';
 import { PROPERTY_VIDEOS } from '../config/propertyMedia';
 import { useLanguage } from '../i18n/LanguageContext';
 
@@ -14,6 +26,8 @@ export const BilingualVideoPlayer: React.FC = () => {
   const [forceSpanishFallback, setForceSpanishFallback] = useState(false);
   const [modalOpen, setModalOpen] = useState(false);
   const [autoplayBlocked, setAutoplayBlocked] = useState(false);
+  const [isBuffering, setIsBuffering] = useState(false);
+  const [hasError, setHasError] = useState(false);
 
   const modalContainerRef = useRef<HTMLDivElement | null>(null);
   const modalVideoRef = useRef<FullscreenVideoElement | null>(null);
@@ -40,6 +54,8 @@ export const BilingualVideoPlayer: React.FC = () => {
     }
     setModalOpen(false);
     setAutoplayBlocked(false);
+    setIsBuffering(false);
+    setHasError(false);
   }, []);
 
   // Lock body scroll & close on Escape while modal is open
@@ -70,30 +86,59 @@ export const BilingualVideoPlayer: React.FC = () => {
     if (!videoEl) return;
 
     setAutoplayBlocked(false);
+    setHasError(false);
+    setIsBuffering(true);
+    videoEl.defaultMuted = false;
     videoEl.muted = false;
     videoEl.volume = 1;
 
     const playPromise = videoEl.play();
     if (playPromise !== undefined) {
-      playPromise.catch(() => {
-        setAutoplayBlocked(true);
-      });
+      playPromise
+        .then(() => {
+          setAutoplayBlocked(false);
+          setIsBuffering(false);
+        })
+        .catch(() => {
+          setAutoplayBlocked(true);
+          setIsBuffering(false);
+        });
     }
   }, [modalOpen, videoToRender.src]);
 
   const handleManualPlayWithAudio = () => {
     const videoEl = modalVideoRef.current;
     if (!videoEl) return;
+    setHasError(false);
+    setAutoplayBlocked(false);
+    videoEl.defaultMuted = false;
     videoEl.muted = false;
     videoEl.volume = 1;
     videoEl
       .play()
       .then(() => {
         setAutoplayBlocked(false);
+        setIsBuffering(false);
       })
       .catch(() => {
-        // Keep controls available
+        setAutoplayBlocked(true);
       });
+  };
+
+  const handleRetryLoad = () => {
+    const videoEl = modalVideoRef.current;
+    if (!videoEl) return;
+    setHasError(false);
+    setAutoplayBlocked(false);
+    setIsBuffering(true);
+    videoEl.defaultMuted = false;
+    videoEl.muted = false;
+    videoEl.volume = 1;
+    videoEl.load();
+    videoEl.play().catch(() => {
+      setIsBuffering(false);
+      setAutoplayBlocked(true);
+    });
   };
 
   const handleNativeFullscreen = () => {
@@ -175,12 +220,35 @@ export const BilingualVideoPlayer: React.FC = () => {
                 autoPlay
                 playsInline
                 preload="auto"
+                onLoadStart={() => {
+                  setIsBuffering(true);
+                  setHasError(false);
+                }}
+                onWaiting={() => setIsBuffering(true)}
+                onLoadedData={() => setIsBuffering(false)}
+                onCanPlay={() => setIsBuffering(false)}
+                onPlaying={() => {
+                  setIsBuffering(false);
+                  setAutoplayBlocked(false);
+                  setHasError(false);
+                }}
+                onError={() => {
+                  setIsBuffering(false);
+                  setHasError(true);
+                }}
                 className="w-full h-full object-contain bg-black"
-              >
-                <source src={videoToRender.src} type="video/mp4" />
-              </video>
+              />
 
-              {autoplayBlocked && (
+              {isBuffering && !hasError && !autoplayBlocked && (
+                <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-2 bg-black/40">
+                  <Loader2 className="w-8 h-8 text-gallery-white animate-spin" />
+                  <span className="text-xs font-medium text-gallery-white/90 tracking-wide">
+                    {t.multimedia.videoLoading}
+                  </span>
+                </div>
+              )}
+
+              {autoplayBlocked && !hasError && (
                 <div className="absolute inset-0 flex items-center justify-center bg-black/60 backdrop-blur-sm">
                   <button
                     type="button"
@@ -190,6 +258,39 @@ export const BilingualVideoPlayer: React.FC = () => {
                     <Volume2 className="w-5 h-5" />
                     <span>{t.multimedia.videoPlayCta}</span>
                   </button>
+                </div>
+              )}
+
+              {hasError && (
+                <div className="absolute inset-0 flex items-center justify-center bg-miro-ink/90 p-5 text-center">
+                  <div className="max-w-md space-y-3 text-gallery-white">
+                    <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-miro-red/20 text-miro-red mx-auto">
+                      <AlertCircle className="w-6 h-6" />
+                    </div>
+                    <h4 className="font-serif text-2xl">{t.multimedia.videoErrorTitle}</h4>
+                    <p className="text-xs sm:text-sm text-gallery-line/85">
+                      {t.multimedia.videoErrorBody}
+                    </p>
+                    <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
+                      <button
+                        type="button"
+                        onClick={handleRetryLoad}
+                        className="inline-flex items-center gap-2 min-h-[44px] px-5 rounded-full bg-miro-red text-white text-xs font-semibold uppercase tracking-wider hover:brightness-110 transition-all"
+                      >
+                        <RotateCcw className="w-4 h-4" />
+                        <span>{t.multimedia.videoRetry}</span>
+                      </button>
+                      <a
+                        href={videoToRender.src}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 min-h-[44px] px-5 rounded-full border border-white/25 bg-white/10 text-gallery-white text-xs font-semibold uppercase tracking-wider hover:bg-white/20 transition-colors"
+                      >
+                        <span>{t.multimedia.videoOpenDirect}</span>
+                        <ExternalLink className="w-3.5 h-3.5" />
+                      </a>
+                    </div>
+                  </div>
                 </div>
               )}
             </div>

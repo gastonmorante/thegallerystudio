@@ -179,8 +179,6 @@ export const AMENITIES_GALLERY: GalleryPhoto[] = manifest.amenities.map((item, i
   },
 }));
 
-export const HERO_IMAGE: GalleryPhoto = INTERIOR_GALLERY[0];
-
 export const DIPTYCH_AMENITIES = {
   rooftop: AMENITIES_GALLERY[12] || AMENITIES_GALLERY[0],
   miroLobby: AMENITIES_GALLERY[10] || AMENITIES_GALLERY[1],

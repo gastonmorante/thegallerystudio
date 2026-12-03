@@ -69,7 +69,6 @@ export interface TranslationSchema {
     subtitle: string;
     tabInterior: string;
     tabAmenities: string;
-    swipeHint: string;
     openLightbox: string;
     closeLightbox: string;
     previous: string;
@@ -90,8 +89,6 @@ export interface TranslationSchema {
     eyebrow: string;
     title: string;
     subtitle: string;
-    diptychCaption1: string;
-    diptychCaption2: string;
     items: AmenityItem[];
   };
   videoSection: {
@@ -105,21 +102,9 @@ export interface TranslationSchema {
     subtitle: string;
   };
   multimedia: {
-    eyebrow: string;
-    title: string;
-    subtitle: string;
-    tabTour: string;
-    tabVideo: string;
-    tourHint: string;
     tourCloudPanoLabel: string;
     tourOpenExternal: string;
-    zoomIn: string;
-    zoomOut: string;
-    fullscreen: string;
-    scenesLabel: string;
     videoLanguageBadge: string;
-    videoPlayingEs: string;
-    videoPlayingEn: string;
     videoPendingTitle: string;
     videoPendingBody: string;
     videoPlaySpanishFallback: string;
@@ -128,6 +113,11 @@ export interface TranslationSchema {
     videoModalClose: string;
     videoNativeFullscreen: string;
     videoDurationBadge: string;
+    videoLoading: string;
+    videoErrorTitle: string;
+    videoErrorBody: string;
+    videoRetry: string;
+    videoOpenDirect: string;
   };
   location: {
     eyebrow: string;
@@ -234,7 +224,6 @@ export const translations: Record<Language, TranslationSchema> = {
         'Recorre cada detalle del interior del estudio y las amenidades artísticas del condominio. Desliza o abre cualquier toma en pantalla completa.',
       tabInterior: 'Interior del Estudio',
       tabAmenities: 'Amenidades',
-      swipeHint: 'Desliza para explorar • Toca para ampliar',
       openLightbox: 'Ampliar fotografía',
       closeLightbox: 'Cerrar visor',
       previous: 'Fotografía anterior',
@@ -306,8 +295,6 @@ export const translations: Record<Language, TranslationSchema> = {
       title: 'Amenidades de arte, bienestar y entretenimiento',
       subtitle:
         'Inspirado en galerías contemporáneas —con obras originales de estética Miró y murales de autor— The Gallery Condos eleva la experiencia residencial.',
-      diptychCaption1: 'Rooftop Pool panorámica (Solo adultos) con vista al mar Caribe',
-      diptychCaption2: 'Lobby galería con piezas de inspiración Joan Miró',
       items: [
         {
           id: 'pools',
@@ -388,22 +375,9 @@ export const translations: Record<Language, TranslationSchema> = {
         'Muévete libremente por la entrada, habitación King Size, balcón privado y baño completo desde cualquier dispositivo.',
     },
     multimedia: {
-      eyebrow: 'Experiencia Inmersiva',
-      title: 'Recorre el Studio en 360° y Video',
-      subtitle:
-        'Explora cada rincón en vista panorámica interactiva o reproduce el recorrido audiovisual del estudio.',
-      tabTour: 'Tour Virtual 360°',
-      tabVideo: 'Video del Studio',
-      tourHint: 'Arrastra para girar 360° • Usa los controles para zoom o pantalla completa',
       tourCloudPanoLabel: 'Tour CloudPano',
       tourOpenExternal: 'Abrir en CloudPano',
-      zoomIn: 'Acercar vista',
-      zoomOut: 'Alejar vista',
-      fullscreen: 'Pantalla completa',
-      scenesLabel: 'Escenas del Studio:',
       videoLanguageBadge: 'Audio y subtítulos en Español (ES)',
-      videoPlayingEs: 'Reproduciendo versión en Español (ES)',
-      videoPlayingEn: 'Reproduciendo versión en Inglés (EN)',
       videoPendingTitle: 'Video en Inglés en sincronización',
       videoPendingBody:
         'La pista de video en Inglés se encuentra en proceso de renderizado y carga en la carpeta de medios. Mientras tanto, puedes reproducir el recorrido completo en Español o solicitar el enlace directo.',
@@ -413,6 +387,12 @@ export const translations: Record<Language, TranslationSchema> = {
       videoModalClose: 'Cerrar video',
       videoNativeFullscreen: 'Pantalla completa',
       videoDurationBadge: 'Full HD 1080p • 1:28 • Con audio',
+      videoLoading: 'Cargando video...',
+      videoErrorTitle: 'No se pudo cargar el video',
+      videoErrorBody:
+        'Verifica tu conexión a internet e intenta nuevamente, o abre el video directamente en otra pestaña.',
+      videoRetry: 'Reintentar',
+      videoOpenDirect: 'Abrir video directo',
     },
     location: {
       eyebrow: 'Ubicación Privilegiada',
@@ -554,7 +534,6 @@ export const translations: Record<Language, TranslationSchema> = {
         'Browse every detail of the studio interior and resort amenities. Swipe on mobile or open any photograph in full-screen zoom.',
       tabInterior: 'Studio Interior',
       tabAmenities: 'Amenities',
-      swipeHint: 'Swipe to browse • Tap to enlarge',
       openLightbox: 'Enlarge photo',
       closeLightbox: 'Close lightbox',
       previous: 'Previous photo',
@@ -626,8 +605,6 @@ export const translations: Record<Language, TranslationSchema> = {
       title: 'Art, wellness & leisure amenities',
       subtitle:
         'Inspired by modern art galleries —featuring Miró-inspired works and signature murals— The Gallery Condos elevates everyday coastal living.',
-      diptychCaption1: 'Panoramic Adults-Only Rooftop Pool overlooking the Caribbean',
-      diptychCaption2: 'Gallery lobby adorned with Joan Miró-inspired pieces',
       items: [
         {
           id: 'pools',
@@ -708,22 +685,9 @@ export const translations: Record<Language, TranslationSchema> = {
         'Pan and zoom seamlessly across the entrance, King Size bedroom, private balcony, and full bathroom from any device.',
     },
     multimedia: {
-      eyebrow: 'Immersive Preview',
-      title: 'Explore the 360° Virtual Tour & Video',
-      subtitle:
-        'Step inside every angle with our interactive 360° viewer or watch the bilingual property walkthrough.',
-      tabTour: '360° Virtual Tour',
-      tabVideo: 'Studio Video',
-      tourHint: 'Drag to look around 360° • Use controls to zoom or enter fullscreen',
       tourCloudPanoLabel: 'CloudPano Tour',
       tourOpenExternal: 'Open in CloudPano',
-      zoomIn: 'Zoom in',
-      zoomOut: 'Zoom out',
-      fullscreen: 'Fullscreen',
-      scenesLabel: 'Studio Scenes:',
       videoLanguageBadge: 'English Audio & Subtitles (EN)',
-      videoPlayingEs: 'Playing Spanish version (ES)',
-      videoPlayingEn: 'Playing English version (EN)',
       videoPendingTitle: 'English Video Sync Pending',
       videoPendingBody:
         'The English-narrated video file is awaiting final upload to the media folder. Meanwhile, you can watch the full subtitled Spanish walkthrough or request the direct link.',
@@ -733,6 +697,12 @@ export const translations: Record<Language, TranslationSchema> = {
       videoModalClose: 'Close video',
       videoNativeFullscreen: 'Fullscreen',
       videoDurationBadge: 'Full HD 1080p • 1:28 • With audio',
+      videoLoading: 'Loading video...',
+      videoErrorTitle: 'Unable to load video',
+      videoErrorBody:
+        'Check your connection and retry, or open the video stream directly in a new tab.',
+      videoRetry: 'Retry',
+      videoOpenDirect: 'Open video directly',
     },
     location: {
       eyebrow: 'Prime Central Location',

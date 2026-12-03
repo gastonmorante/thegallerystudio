@@ -9,9 +9,10 @@ export const Navbar: React.FC = () => {
 
   const navLinks = [
     { href: '#galeria', label: t.nav.gallery },
+    { href: '#video', label: t.nav.video },
+    { href: '#tour-360', label: t.nav.tour360 },
     { href: '#studio', label: t.nav.studio },
     { href: '#amenidades', label: t.nav.amenities },
-    { href: '#multimedia', label: t.nav.multimedia },
     { href: '#ubicacion', label: t.nav.location },
     { href: '#contacto', label: t.nav.contact },
   ];

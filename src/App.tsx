@@ -1,22 +1,20 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { LanguageProvider } from './i18n/LanguageContext';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { GallerySection } from './components/GallerySection';
+import { VideoSection } from './components/VideoSection';
+import { Tour360Section } from './components/Tour360Section';
 import { StudioFeatures } from './components/StudioFeatures';
 import { AmenitiesSection } from './components/AmenitiesSection';
-import { MultimediaSection, MultimediaTab } from './components/MultimediaSection';
 import { LocationSection } from './components/LocationSection';
 import { ContactSection } from './components/ContactSection';
 import { WhatsAppFloat } from './components/WhatsAppFloat';
 import { Footer } from './components/Footer';
 
 export const App: React.FC = () => {
-  const [multimediaTab, setMultimediaTab] = useState<MultimediaTab>('tour');
-
   const handleExploreTour = () => {
-    setMultimediaTab('tour');
-    const el = document.getElementById('multimedia');
+    const el = document.getElementById('tour-360');
     if (el) {
       el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
@@ -29,9 +27,10 @@ export const App: React.FC = () => {
         <main className="flex-1">
           <Hero onExploreTour={handleExploreTour} />
           <GallerySection />
+          <VideoSection />
+          <Tour360Section />
           <StudioFeatures />
           <AmenitiesSection />
-          <MultimediaSection activeTab={multimediaTab} onTabChange={setMultimediaTab} />
           <LocationSection />
           <ContactSection />
         </main>

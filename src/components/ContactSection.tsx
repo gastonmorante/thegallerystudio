@@ -73,7 +73,7 @@ export const ContactSection: React.FC = () => {
   )}`;
 
   return (
-    <section id="contacto" className="relative py-16 sm:py-24 px-4 sm:px-6 lg:px-10 bg-gallery-ivory border-t border-gallery-line">
+    <section id="contacto" className="relative py-16 sm:py-24 px-4 sm:px-6 lg:px-10 bg-gallery-white border-t border-gallery-line">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           {/* Left Column: Advisor Card & Direct Contact */}
@@ -96,7 +96,7 @@ export const ContactSection: React.FC = () => {
             <MiroSectionDivider accent="red" className="mt-6 mb-8" />
 
             {/* Direct Advisor Plaque */}
-            <div className="relative p-6 sm:p-7 rounded-2xl bg-gallery-white border border-gallery-line shadow-plaque overflow-hidden">
+            <div className="relative p-6 sm:p-7 rounded-2xl bg-gallery-ivory border border-gallery-line shadow-plaque overflow-hidden">
               <MiroConstellation
                 variant="contact"
                 className="w-36 h-28 absolute -right-4 -top-4 opacity-50"

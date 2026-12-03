@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:23:59.834Z",
+  "generatedAt": "2026-12-03T15:50:19.130Z",
   "ffmpegUsed": false,
   "interior": [
     {
@@ -377,8 +377,8 @@
     "en": {
       "src": "/media/video/video-en.mp4",
       "poster": "/media/video/poster-en.webp",
-      "available": false,
-      "bytes": 0
+      "available": true,
+      "bytes": 180209208
     }
   }
 }

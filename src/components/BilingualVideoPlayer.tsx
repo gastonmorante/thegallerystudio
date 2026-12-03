@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Film, Globe, PlayCircle } from 'lucide-react';
 import { PROPERTY_VIDEOS } from '../config/propertyMedia';
 import { useLanguage } from '../i18n/LanguageContext';
@@ -6,6 +6,10 @@ import { useLanguage } from '../i18n/LanguageContext';
 export const BilingualVideoPlayer: React.FC = () => {
   const { language, t } = useLanguage();
   const [forceSpanishFallback, setForceSpanishFallback] = useState(false);
+
+  useEffect(() => {
+    setForceSpanishFallback(false);
+  }, [language]);
 
   const activeConfig = PROPERTY_VIDEOS[language];
   const spanishConfig = PROPERTY_VIDEOS.es;

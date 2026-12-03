@@ -23,7 +23,7 @@ export const StudioFeatures: React.FC = () => {
   const { t } = useLanguage();
 
   return (
-    <section id="studio" className="relative py-16 sm:py-24 px-4 sm:px-6 lg:px-10 bg-gallery-white border-y border-gallery-line">
+    <section id="studio" className="relative py-16 sm:py-24 px-4 sm:px-6 lg:px-10 bg-gallery-ivory border-t border-gallery-line">
       <div className="max-w-7xl mx-auto">
         {/* Header with subtle Miró constellation in negative space */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-12 sm:mb-16">
@@ -66,11 +66,11 @@ export const StudioFeatures: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.45, delay: idx * 0.05 }}
-                className="group relative flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-gallery-ivory border border-gallery-line hover:border-miro-ink/50 transition-colors"
+                className="group relative flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-gallery-white border border-gallery-line hover:border-miro-ink/50 transition-colors"
               >
                 <div>
                   <div className="flex items-center justify-between mb-6">
-                    <span className="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-gallery-white border border-gallery-line text-miro-ink group-hover:bg-miro-ink group-hover:text-gallery-white transition-colors">
+                    <span className="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-gallery-ivory border border-gallery-line text-miro-ink group-hover:bg-miro-ink group-hover:text-gallery-white transition-colors">
                       <Icon className="w-5 h-5 stroke-[1.6]" />
                     </span>
                     <div className="flex items-center gap-2">

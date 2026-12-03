@@ -145,14 +145,14 @@ export const Tour360Viewer: React.FC = () => {
             aria-label={activeScene?.label[language]}
           />
 
-          {/* Top-left Active Scene Badge */}
+          {/* Active Scene Badge (bottom-left on mobile to avoid top-right zoom controls) */}
           {activeScene && (
-            <div className="pointer-events-none absolute top-3.5 left-3.5 z-10 px-3.5 py-2 rounded-xl bg-miro-ink/75 backdrop-blur-md text-gallery-white border border-white/15">
-              <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-widest text-miro-yellow">
-                <Compass className="w-3.5 h-3.5" />
+            <div className="pointer-events-none absolute bottom-3 left-3 sm:bottom-auto sm:top-3.5 sm:left-3.5 z-10 max-w-[calc(100%-24px)] sm:max-w-xs px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-xl bg-miro-ink/75 backdrop-blur-md text-gallery-white border border-white/15">
+              <div className="flex items-center gap-1.5 text-[10px] sm:text-[11px] font-semibold uppercase tracking-widest text-miro-yellow">
+                <Compass className="w-3.5 h-3.5 shrink-0" />
                 <span>360°</span>
               </div>
-              <p className="text-sm font-medium mt-0.5">{activeScene.label[language]}</p>
+              <p className="text-xs sm:text-sm font-medium mt-0.5 truncate">{activeScene.label[language]}</p>
             </div>
           )}
 

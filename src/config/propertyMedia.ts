@@ -279,12 +279,12 @@ export const PROPERTY_VIDEOS: Record<Language, VideoSourceConfig> = {
     poster: manifest.videos.en.poster,
     available: manifest.videos.en.available,
     label: {
-      es: 'Video Recorrido — Versión Inglés (EN)',
-      en: 'Video Walkthrough — English Edition (EN)',
+      es: 'Video Recorrido — Inglés (Subtitulado)',
+      en: 'Video Walkthrough — English (Subtitled)',
     },
     description: {
-      es: 'Versión narrada en inglés del recorrido por el Studio y amenidades.',
-      en: 'English-narrated walkthrough showcasing the Studio interior and resort amenities.',
+      es: 'Versión en inglés con subtítulos del recorrido completo por el Studio de 34.5 m² y amenidades.',
+      en: 'English-subtitled full walkthrough showcasing the 34.5 m² Studio interior and resort amenities.',
     },
   },
 };

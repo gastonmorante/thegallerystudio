@@ -92,7 +92,7 @@ export const GallerySection: React.FC = () => {
   };
 
   return (
-    <section id="galeria" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-10 bg-gallery-ivory">
+    <section id="galeria" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-10 bg-gallery-white border-t border-gallery-line">
       <div className="max-w-7xl mx-auto">
         {/* Header + Category Switcher */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 sm:mb-12">
@@ -171,7 +171,7 @@ export const GallerySection: React.FC = () => {
 
         {/* Main Touch-Swipe Carousel Frame */}
         {activePhoto && (
-          <div className="bg-gallery-white rounded-3xl border border-gallery-line p-3 sm:p-5 shadow-gallery">
+          <div className="bg-gallery-ivory rounded-3xl border border-gallery-line p-3 sm:p-5 shadow-gallery">
             <div
               className="relative overflow-hidden rounded-2xl bg-gallery-plinth aspect-[16/10] sm:aspect-[16/9] select-none touch-pan-y"
               onTouchStart={onTouchStart}

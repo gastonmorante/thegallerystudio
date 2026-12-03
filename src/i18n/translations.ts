@@ -35,9 +35,10 @@ export interface TranslationSchema {
     brandPrimary: string;
     brandSecondary: string;
     gallery: string;
+    video: string;
+    tour360: string;
     studio: string;
     amenities: string;
-    multimedia: string;
     location: string;
     contact: string;
     cta: string;
@@ -92,6 +93,16 @@ export interface TranslationSchema {
     diptychCaption1: string;
     diptychCaption2: string;
     items: AmenityItem[];
+  };
+  videoSection: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+  };
+  tourSection: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
   };
   multimedia: {
     eyebrow: string;
@@ -182,9 +193,10 @@ export const translations: Record<Language, TranslationSchema> = {
       brandPrimary: 'THE GALLERY',
       brandSecondary: 'STUDIO 34.5m²',
       gallery: 'Galería',
+      video: 'Video',
+      tour360: 'Tour 360°',
       studio: 'El Studio',
       amenities: 'Amenidades',
-      multimedia: 'Tour 360° & Video',
       location: 'Ubicación',
       contact: 'Contacto',
       cta: 'Agendar visita',
@@ -358,6 +370,18 @@ export const translations: Record<Language, TranslationSchema> = {
         },
       ],
     },
+    videoSection: {
+      eyebrow: 'Recorrido Audiovisual',
+      title: 'Vive el Studio en Video',
+      subtitle:
+        'Recorre el Studio de 34.5 m², su terraza y las amenidades de The Gallery Condos en video con audio y subtítulos adaptados al idioma activo.',
+    },
+    tourSection: {
+      eyebrow: 'Recorrido Inmersivo 360°',
+      title: 'Explora cada espacio en Tour Virtual 360°',
+      subtitle:
+        'Muévete libremente por la entrada, habitación King Size, balcón privado y baño completo desde cualquier dispositivo.',
+    },
     multimedia: {
       eyebrow: 'Experiencia Inmersiva',
       title: 'Recorre el Studio en 360° y Video',
@@ -373,7 +397,7 @@ export const translations: Record<Language, TranslationSchema> = {
       zoomOut: 'Alejar vista',
       fullscreen: 'Pantalla completa',
       scenesLabel: 'Escenas del Studio:',
-      videoLanguageBadge: 'Audio y subtítulos en Español',
+      videoLanguageBadge: 'Audio y subtítulos en Español (ES)',
       videoPlayingEs: 'Reproduciendo versión en Español (ES)',
       videoPlayingEn: 'Reproduciendo versión en Inglés (EN)',
       videoPendingTitle: 'Video en Inglés en sincronización',
@@ -484,9 +508,10 @@ export const translations: Record<Language, TranslationSchema> = {
       brandPrimary: 'THE GALLERY',
       brandSecondary: 'STUDIO 34.5m²',
       gallery: 'Gallery',
+      video: 'Video',
+      tour360: '360° Tour',
       studio: 'The Studio',
       amenities: 'Amenities',
-      multimedia: '360° Tour & Video',
       location: 'Location',
       contact: 'Contact',
       cta: 'Book a viewing',
@@ -660,6 +685,18 @@ export const translations: Record<Language, TranslationSchema> = {
         },
       ],
     },
+    videoSection: {
+      eyebrow: 'Video Walkthrough',
+      title: 'Experience the Studio on Video',
+      subtitle:
+        'Tour the 34.5 m² Studio, private balcony, and The Gallery Condos amenities in full HD video automatically matched to your selected language.',
+    },
+    tourSection: {
+      eyebrow: 'Immersive 360° Experience',
+      title: 'Explore every angle in the 360° Virtual Tour',
+      subtitle:
+        'Pan and zoom seamlessly across the entrance, King Size bedroom, private balcony, and full bathroom from any device.',
+    },
     multimedia: {
       eyebrow: 'Immersive Preview',
       title: 'Explore the 360° Virtual Tour & Video',
@@ -675,7 +712,7 @@ export const translations: Record<Language, TranslationSchema> = {
       zoomOut: 'Zoom out',
       fullscreen: 'Fullscreen',
       scenesLabel: 'Studio Scenes:',
-      videoLanguageBadge: 'English Edition (EN)',
+      videoLanguageBadge: 'English Audio & Subtitles (EN)',
       videoPlayingEs: 'Playing Spanish version (ES)',
       videoPlayingEn: 'Playing English version (EN)',
       videoPendingTitle: 'English Video Sync Pending',

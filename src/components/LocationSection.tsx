@@ -30,7 +30,7 @@ export const LocationSection: React.FC = () => {
     : CONDO_DIRECTIONS_URL;
 
   return (
-    <section id="ubicacion" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-10 bg-gallery-white border-t border-gallery-line">
+    <section id="ubicacion" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-10 bg-gallery-ivory border-t border-gallery-line">
       <div className="max-w-7xl mx-auto">
         <div className="max-w-3xl mb-10 sm:mb-14">
           <div className="inline-flex items-center gap-2.5 mb-3">
@@ -67,7 +67,7 @@ export const LocationSection: React.FC = () => {
             </div>
 
             {/* Address Plaque + Directions Bar */}
-            <div className="mt-4 p-4 sm:p-5 rounded-2xl bg-gallery-ivory border border-gallery-line flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="mt-4 p-4 sm:p-5 rounded-2xl bg-gallery-white border border-gallery-line flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-miro-red shrink-0 mt-0.5" />
                 <div>
@@ -117,7 +117,7 @@ export const LocationSection: React.FC = () => {
                   className={`w-full text-left p-5 sm:p-6 rounded-2xl border transition-all min-h-[44px] ${
                     isActive
                       ? 'bg-gallery-plinth border-miro-ink shadow-plaque'
-                      : 'bg-gallery-ivory border-gallery-line hover:border-miro-ink/50'
+                      : 'bg-gallery-white border-gallery-line hover:border-miro-ink/50'
                   }`}
                   aria-pressed={isActive}
                 >

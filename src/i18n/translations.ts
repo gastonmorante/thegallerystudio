@@ -182,6 +182,8 @@ export interface TranslationSchema {
     tagline: string;
     rights: string;
     addressShort: string;
+    madeByPrefix: string;
+    madeByBrand: string;
   };
 }
 
@@ -503,6 +505,8 @@ export const translations: Record<Language, TranslationSchema> = {
       tagline: 'Studio 34.5 m² • Arquitectura de autor inspirada en el arte contemporáneo',
       rights: 'Todos los derechos reservados.',
       addressShort: 'Av. Constituyentes esq. 15 Av. Norte, Centro, Playa del Carmen, Q.R.',
+      madeByPrefix: 'Realizado por',
+      madeByBrand: 'negocioup',
     },
   },
   en: {
@@ -822,6 +826,8 @@ export const translations: Record<Language, TranslationSchema> = {
       tagline: '34.5 m² Studio • Contemporary gallery-inspired coastal living',
       rights: 'All rights reserved.',
       addressShort: 'Av. Constituyentes & 15th Ave. N., Centro, Playa del Carmen, Q.R.',
+      madeByPrefix: 'Created by',
+      madeByBrand: 'negocioup',
     },
   },
 };

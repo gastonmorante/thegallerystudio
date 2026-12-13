@@ -151,6 +151,58 @@ const AMENITY_CAPTIONS: Array<Record<Language, string>> = [
     es: 'Arquitectura blanca minimalista y terrazas escalonadas',
     en: 'Minimalist white architecture and terraced balconies',
   },
+  {
+    es: 'Rooftop Pool con camastros y vista panorámica al Caribe',
+    en: 'Rooftop Pool deck with sun loungers and panoramic Caribbean views',
+  },
+  {
+    es: 'Área de asoleadero y bar en el Rooftop solo adultos',
+    en: 'Adults-only Rooftop sun deck and lounge bar',
+  },
+  {
+    es: 'Alberca principal en planta baja rodeada de palmeras',
+    en: 'Ground-floor main swimming pool surrounded by tropical palms',
+  },
+  {
+    es: 'Zona de descanso y camastros junto a la alberca familiar',
+    en: 'Poolside lounging area by the ground-floor family pool',
+  },
+  {
+    es: 'Arquitectura moderna y terrazas sobre la alberca principal',
+    en: 'Modern architecture and private terraces overlooking the main pool',
+  },
+  {
+    es: 'Cine privado con butacas reclinables y pantalla de gran formato',
+    en: 'Private cinema theater with plush reclining seating and large screen',
+  },
+  {
+    es: 'Sala de proyección acústica para noches de cine exclusivas',
+    en: 'Acoustic screening room designed for private movie nights',
+  },
+  {
+    es: 'Detalle de sala de cine privada para residentes y huéspedes',
+    en: 'Private resident screening theater lounge view',
+  },
+  {
+    es: 'Sala de juegos social con mesa de billar y zona lounge',
+    en: 'Social game lounge with billiards table and seating area',
+  },
+  {
+    es: 'Área recreativa con mesa de ping pong y arte contemporáneo',
+    en: 'Recreation space with ping pong table and contemporary artwork',
+  },
+  {
+    es: 'Espacio de entretenimiento y convivencia en The Gallery Condos',
+    en: 'Entertainment and social lounge at The Gallery Condos',
+  },
+  {
+    es: 'Lobby principal de diseño contemporáneo y recepción 24/7',
+    en: 'Contemporary main lobby reception with 24/7 concierge desk',
+  },
+  {
+    es: 'Restaurante y área gastronómica dentro del condominio',
+    en: 'On-site restaurant and dining space inside the condominium',
+  },
 ];
 
 export const CLOUDPANO_TOUR_URL = 'https://app.cloudpano.com/tours/4VcIYLESR';

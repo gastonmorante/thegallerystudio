@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:15:47.105Z",
+  "generatedAt": "2026-12-13T18:01:59.510Z",
   "ffmpegUsed": true,
   "interior": [
     {
@@ -323,6 +323,136 @@
       "height": 900,
       "beforeBytes": 2536192,
       "afterBytes": 101908
+    },
+    {
+      "id": "amenity-15",
+      "sourceFile": "raw-assets/Amenidades/a15-roof-1.jpeg",
+      "src800": "/media/gallery/amenities/amenity-15-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-15-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2462380,
+      "afterBytes": 240398
+    },
+    {
+      "id": "amenity-16",
+      "sourceFile": "raw-assets/Amenidades/a16-roof-2.jpeg",
+      "src800": "/media/gallery/amenities/amenity-16-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-16-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2446644,
+      "afterBytes": 234808
+    },
+    {
+      "id": "amenity-17",
+      "sourceFile": "raw-assets/Amenidades/a17-main-pool-1.jpeg",
+      "src800": "/media/gallery/amenities/amenity-17-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-17-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2635237,
+      "afterBytes": 271224
+    },
+    {
+      "id": "amenity-18",
+      "sourceFile": "raw-assets/Amenidades/a18-main-pool-2.jpeg",
+      "src800": "/media/gallery/amenities/amenity-18-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-18-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2348772,
+      "afterBytes": 219794
+    },
+    {
+      "id": "amenity-19",
+      "sourceFile": "raw-assets/Amenidades/a19-main-pool-3.jpeg",
+      "src800": "/media/gallery/amenities/amenity-19-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-19-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2298888,
+      "afterBytes": 221158
+    },
+    {
+      "id": "amenity-20",
+      "sourceFile": "raw-assets/Amenidades/a20-cinema-1.jpeg",
+      "src800": "/media/gallery/amenities/amenity-20-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-20-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2243046,
+      "afterBytes": 164280
+    },
+    {
+      "id": "amenity-21",
+      "sourceFile": "raw-assets/Amenidades/a21-cinema-2.jpeg",
+      "src800": "/media/gallery/amenities/amenity-21-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-21-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2053482,
+      "afterBytes": 128692
+    },
+    {
+      "id": "amenity-22",
+      "sourceFile": "raw-assets/Amenidades/a22-cinema-3.jpeg",
+      "src800": "/media/gallery/amenities/amenity-22-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-22-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2028718,
+      "afterBytes": 93190
+    },
+    {
+      "id": "amenity-23",
+      "sourceFile": "raw-assets/Amenidades/a23-game-room-1.jpeg",
+      "src800": "/media/gallery/amenities/amenity-23-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-23-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 1995031,
+      "afterBytes": 86852
+    },
+    {
+      "id": "amenity-24",
+      "sourceFile": "raw-assets/Amenidades/a24-game-room-2.jpeg",
+      "src800": "/media/gallery/amenities/amenity-24-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-24-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 1908534,
+      "afterBytes": 117574
+    },
+    {
+      "id": "amenity-25",
+      "sourceFile": "raw-assets/Amenidades/a25-game-room-3.jpeg",
+      "src800": "/media/gallery/amenities/amenity-25-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-25-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 1636593,
+      "afterBytes": 79426
+    },
+    {
+      "id": "amenity-26",
+      "sourceFile": "raw-assets/Amenidades/a26-lobby.jpeg",
+      "src800": "/media/gallery/amenities/amenity-26-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-26-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 1861614,
+      "afterBytes": 125602
+    },
+    {
+      "id": "amenity-27",
+      "sourceFile": "raw-assets/Amenidades/a27-restaurante.jpeg",
+      "src800": "/media/gallery/amenities/amenity-27-800.webp",
+      "src1600": "/media/gallery/amenities/amenity-27-1600.webp",
+      "width": 1600,
+      "height": 900,
+      "beforeBytes": 2312993,
+      "afterBytes": 221074
     }
   ],
   "tour360": [],

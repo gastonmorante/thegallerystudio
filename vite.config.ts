@@ -16,6 +16,7 @@ export default defineConfig({
         '**/tomas terceros/**',
         '**/videos finales/**',
         '**/raw-assets/**',
+        '**/fotos nuevas/**',
         '**/Adobe Premiere Pro*/**',
         '**/Animation Composer/**',
       ],
